@@ -1,14 +1,14 @@
-\# Intelligent Multi-Office IT Control Plane
+# Intelligent Multi-Office IT Control Plane
 
 
 
-!\[Python](https://img.shields.io/badge/Python-3.13-blue)
+![Python](https://img.shields.io/badge/Python-3.13-blue)
 
-!\[Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red)
+![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red)
 
-!\[Tests](https://img.shields.io/badge/Tests-62%20Passed-brightgreen)
+![Tests](https://img.shields.io/badge/Tests-62%20Passed-brightgreen)
 
-!\[Infrastructure](https://img.shields.io/badge/Infrastructure-Automation-orange)
+![Infrastructure](https://img.shields.io/badge/Infrastructure-Automation-orange)
 
 
 
@@ -16,37 +16,37 @@ An interactive enterprise IT infrastructure simulation platform designed to demo
 
 
 
-\## Global Operations Overview
+## Global Operations Overview
 
 
 
-!\[Operations Overview](docs/screenshots/overview.png)
+![Operations Overview](docs/screenshots/overview.png)
 
 
 
-\## Key Capabilities
+## Key Capabilities
 
 
 
-\- Multi-office infrastructure management across San Francisco, New York and London.
+- Multi-office infrastructure management across San Francisco, New York and London.
 
-\- Automated VLAN, subnet and gateway validation.
+- Automated VLAN, subnet and gateway validation.
 
-\- Firewall security policy validation.
+- Firewall security policy validation.
 
-\- Dual-ISP failover and recovery simulation.
+- Dual-ISP failover and recovery simulation.
 
-\- Site-to-site VPN connectivity monitoring.
+- Site-to-site VPN connectivity monitoring.
 
-\- Rule-based incident correlation and root-cause diagnosis.
+- Rule-based incident correlation and root-cause diagnosis.
 
-\- Office expansion and infrastructure capacity planning.
+- Office expansion and infrastructure capacity planning.
 
-\- Interactive infrastructure event logs.
+- Interactive infrastructure event logs.
 
 
 
-\## System Architecture
+## System Architecture
 
 
 
@@ -54,33 +54,33 @@ An interactive enterprise IT infrastructure simulation platform designed to demo
 
 graph TD
 
-&#x20;   UI\[Streamlit Dashboard]
+&#x20;   UI[Streamlit Dashboard]
 
-&#x20;   UI --> NET\[Network Topology]
+&#x20;   UI --> NET[Network Topology]
 
-&#x20;   UI --> SEC\[Security Validation]
+&#x20;   UI --> SEC[Security Validation]
 
-&#x20;   UI --> SIM\[Resilience Simulator]
+&#x20;   UI --> SIM[Resilience Simulator]
 
-&#x20;   UI --> RCA\[Incident Diagnosis]
+&#x20;   UI --> RCA[Incident Diagnosis]
 
-&#x20;   UI --> PLAN\[Office Expansion Planner]
-
-
-
-&#x20;   NET --> SFO\[San Francisco]
-
-&#x20;   NET --> NYC\[New York]
-
-&#x20;   NET --> LON\[London]
+&#x20;   UI --> PLAN[Office Expansion Planner]
 
 
 
-&#x20;   SIM --> ISP\[Dual ISP Failover]
+&#x20;   NET --> SFO[San Francisco]
 
-&#x20;   SIM --> VPN\[Site-to-Site VPN]
+&#x20;   NET --> NYC[New York]
 
-&#x20;   SIM --> LOG\[Event Logs]
+&#x20;   NET --> LON[London]
+
+
+
+&#x20;   SIM --> ISP[Dual ISP Failover]
+
+&#x20;   SIM --> VPN[Site-to-Site VPN]
+
+&#x20;   SIM --> LOG[Event Logs]
 
 
 
@@ -90,7 +90,7 @@ graph TD
 
 
 
-\## Infrastructure Overview
+## Infrastructure Overview
 
 
 
@@ -114,7 +114,7 @@ graph TD
 
 
 
-\## 1. Multi-Office Network Topology
+## 1. Multi-Office Network Topology
 
 
 
@@ -122,11 +122,11 @@ Visualize network infrastructure across three geographically distributed offices
 
 
 
-!\[Network Topology](docs/screenshots/topology.png)
+![Network Topology](docs/screenshots/topology.png)
 
 
 
-\### Network Segmentation
+### Network Segmentation
 
 
 
@@ -144,7 +144,7 @@ Visualize network infrastructure across three geographically distributed offices
 
 
 
-\## 2. Network Security Validation
+## 2. Network Security Validation
 
 
 
@@ -152,27 +152,27 @@ Automatically identify infrastructure configuration risks.
 
 
 
-\- Overlapping network subnets.
+- Overlapping network subnets.
 
-\- Duplicate VLAN identifiers.
+- Duplicate VLAN identifiers.
 
-\- Invalid gateway configurations.
+- Invalid gateway configurations.
 
-\- Missing required network segments.
+- Missing required network segments.
 
-\- Insecure firewall policies.
+- Insecure firewall policies.
 
-\- Guest network isolation violations.
+- Guest network isolation violations.
 
-\- Missing default-deny firewall policies.
-
-
-
-!\[Security Validation](docs/screenshots/security.png)
+- Missing default-deny firewall policies.
 
 
 
-\## 3. ISP Failover and VPN Resilience
+![Security Validation](docs/screenshots/security.png)
+
+
+
+## 3. ISP Failover and VPN Resilience
 
 
 
@@ -180,25 +180,25 @@ Simulate infrastructure failures and observe their operational impact.
 
 
 
-\- Primary ISP failure.
+- Primary ISP failure.
 
-\- Automatic secondary ISP selection.
+- Automatic secondary ISP selection.
 
-\- Complete office connectivity outage.
+- Complete office connectivity outage.
 
-\- ISP recovery.
+- ISP recovery.
 
-\- VPN tunnel failure and restoration.
+- VPN tunnel failure and restoration.
 
-\- Dependent connectivity failures.
-
-
-
-!\[ISP Failover](docs/screenshots/failover.png)
+- Dependent connectivity failures.
 
 
 
-\## 4. Intelligent Incident Diagnosis
+![ISP Failover](docs/screenshots/failover.png)
+
+
+
+## 4. Intelligent Incident Diagnosis
 
 
 
@@ -206,25 +206,25 @@ A deterministic incident correlation engine identifies infrastructure failures a
 
 
 
-\- Root-cause identification.
+- Root-cause identification.
 
-\- Incident severity classification.
+- Incident severity classification.
 
-\- Business impact assessment.
+- Business impact assessment.
 
-\- Dependent incident suppression.
+- Dependent incident suppression.
 
-\- Recommended remediation steps.
+- Recommended remediation steps.
 
-\- Human approval requirements.
-
-
-
-!\[Incident Diagnosis](docs/screenshots/diagnosis.png)
+- Human approval requirements.
 
 
 
-\## 5. Office Expansion Planner
+![Incident Diagnosis](docs/screenshots/diagnosis.png)
+
+
+
+## 5. Office Expansion Planner
 
 
 
@@ -236,35 +236,35 @@ The planning engine considers:
 
 
 
-\- Employee headcount.
+- Employee headcount.
 
-\- Number of floors.
+- Number of floors.
 
-\- Meeting rooms.
+- Meeting rooms.
 
-\- Guest capacity.
+- Guest capacity.
 
-\- Future workforce growth.
+- Future workforce growth.
 
-\- Wireless access point requirements.
+- Wireless access point requirements.
 
-\- Network switch requirements.
+- Network switch requirements.
 
-\- Firewall redundancy.
+- Firewall redundancy.
 
-\- Internet bandwidth.
+- Internet bandwidth.
 
-\- Conference room AV equipment.
+- Conference room AV equipment.
 
-\- Deployment acceptance checklist.
-
-
-
-!\[Office Expansion Planner](docs/screenshots/office-planner.png)
+- Deployment acceptance checklist.
 
 
 
-\## 6. Infrastructure Event Logs
+![Office Expansion Planner](docs/screenshots/office-planner.png)
+
+
+
+## 6. Infrastructure Event Logs
 
 
 
@@ -272,7 +272,7 @@ Maintain visibility into simulated infrastructure events, including ISP failures
 
 
 
-\## Technology Stack
+## Technology Stack
 
 
 
@@ -302,7 +302,7 @@ The networking dashboard uses Python modules directly. FastAPI and SQLAlchemy su
 
 
 
-\## Project Structure
+## Project Structure
 
 
 
@@ -332,15 +332,15 @@ intelligent-multi-office-it-control-plane/
 
 &#x20;           topology.py
 
-&#x20;           incident\_diagnosis.py
+&#x20;           incident_diagnosis.py
 
-&#x20;           office\_planner.py
+&#x20;           office_planner.py
 
 &#x20;           validators/
 
-&#x20;               vlan\_validator.py
+&#x20;               vlan_validator.py
 
-&#x20;               firewall\_validator.py
+&#x20;               firewall_validator.py
 
 &#x20;           simulators/
 
@@ -348,7 +348,7 @@ intelligent-multi-office-it-control-plane/
 
 &#x20;   dashboard/
 
-&#x20;       network\_dashboard.py
+&#x20;       network_dashboard.py
 
 &#x20;   docs/
 
@@ -364,23 +364,23 @@ intelligent-multi-office-it-control-plane/
 
 
 
-\## Getting Started
+## Getting Started
 
 
 
-\### Prerequisites
+### Prerequisites
 
 
 
-\- Python 3.13
+- Python 3.13
 
-\- Git
+- Git
 
-\- pip
+- pip
 
 
 
-\### Clone the Repository
+### Clone the Repository
 
 
 
@@ -394,7 +394,7 @@ cd intelligent-multi-office-it-control-plane
 
 
 
-\### Create a Virtual Environment
+### Create a Virtual Environment
 
 
 
@@ -430,7 +430,7 @@ source .venv/bin/activate
 
 
 
-\### Install Dependencies
+### Install Dependencies
 
 
 
@@ -442,13 +442,13 @@ python -m pip install -r requirements.txt
 
 
 
-\### Launch the Dashboard
+### Launch the Dashboard
 
 
 
 ```bash
 
-python -m streamlit run dashboard/network\_dashboard.py
+python -m streamlit run dashboard/network_dashboard.py
 
 ```
 
@@ -462,7 +462,7 @@ http://localhost:8501
 
 
 
-\## Automated Testing
+## Automated Testing
 
 
 
@@ -474,7 +474,7 @@ python -m pytest -q
 
 
 
-\### Local Test Results
+### Local Test Results
 
 
 
@@ -504,7 +504,7 @@ Latest local validation: 62 passed, 0 failed.
 
 
 
-\## Continuous Integration
+## Continuous Integration
 
 
 
@@ -512,33 +512,33 @@ GitHub Actions is configured to execute automated validation and testing wheneve
 
 
 
-!\[CI Status](https://github.com/Bharath3636/intelligent-multi-office-it-control-plane/actions/workflows/ci.yml/badge.svg)
+![CI Status](https://github.com/Bharath3636/intelligent-multi-office-it-control-plane/actions/workflows/ci.yml/badge.svg)
 
 
 
-\## Security and Design Principles
+## Security and Design Principles
 
 
 
-\- Network segmentation.
+- Network segmentation.
 
-\- Default-deny firewall policies.
+- Default-deny firewall policies.
 
-\- Guest network isolation.
+- Guest network isolation.
 
-\- Infrastructure redundancy.
+- Infrastructure redundancy.
 
-\- Configuration validation.
+- Configuration validation.
 
-\- Operational visibility.
+- Operational visibility.
 
-\- Human-in-the-loop remediation.
+- Human-in-the-loop remediation.
 
-\- Reproducible infrastructure planning.
+- Reproducible infrastructure planning.
 
 
 
-\## Project Limitations
+## Project Limitations
 
 
 
@@ -546,49 +546,49 @@ This project is a portfolio simulation, not a production network management syst
 
 
 
-\- All network infrastructure and telemetry are simulated.
+- All network infrastructure and telemetry are simulated.
 
-\- No production network devices are accessed.
+- No production network devices are accessed.
 
-\- No real employee information is used.
+- No real employee information is used.
 
-\- Incident diagnosis uses deterministic rules rather than an LLM.
+- Incident diagnosis uses deterministic rules rather than an LLM.
 
-\- Firewall validation is simplified and vendor-neutral.
+- Firewall validation is simplified and vendor-neutral.
 
-\- Failover behavior does not model real routing convergence times.
+- Failover behavior does not model real routing convergence times.
 
-\- Equipment estimates require physical site surveys.
+- Equipment estimates require physical site surveys.
 
-\- Remediation recommendations require human review.
+- Remediation recommendations require human review.
 
-\- Actual network deployments require additional validation.
-
-
-
-\## Future Enhancements
+- Actual network deployments require additional validation.
 
 
 
-\- Containerlab and FRRouting network emulation.
-
-\- Network configuration drift detection.
-
-\- Vendor-specific configuration validation.
-
-\- Infrastructure change approval workflows.
-
-\- LLM-assisted incident investigation.
-
-\- Real-time infrastructure monitoring integrations.
+## Future Enhancements
 
 
 
-\## Author
+- Containerlab and FRRouting network emulation.
+
+- Network configuration drift detection.
+
+- Vendor-specific configuration validation.
+
+- Infrastructure change approval workflows.
+
+- LLM-assisted incident investigation.
+
+- Real-time infrastructure monitoring integrations.
 
 
 
-\### Bharath Reddy Musirika
+## Author
+
+
+
+### Bharath Reddy Musirika
 
 
 
