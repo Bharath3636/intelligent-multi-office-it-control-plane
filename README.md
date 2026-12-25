@@ -2,11 +2,25 @@
 
 
 
-An interactive enterprise IT infrastructure simulation platform
+!\[Python](https://img.shields.io/badge/Python-3.13-blue)
 
-designed to demonstrate network engineering, infrastructure
+!\[Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red)
 
-reliability, security validation and operational automation.
+!\[Tests](https://img.shields.io/badge/Tests-62%20Passed-brightgreen)
+
+!\[Infrastructure](https://img.shields.io/badge/Infrastructure-Automation-orange)
+
+
+
+An interactive enterprise IT infrastructure simulation platform designed to demonstrate network engineering, infrastructure reliability, security validation, incident diagnosis and operational automation.
+
+
+
+\## Global Operations Overview
+
+
+
+!\[Operations Overview](docs/screenshots/overview.png)
 
 
 
@@ -14,9 +28,7 @@ reliability, security validation and operational automation.
 
 
 
-\- Multi-office infrastructure management across San Francisco,
-
-&#x20; New York and London.
+\- Multi-office infrastructure management across San Francisco, New York and London.
 
 \- Automated VLAN, subnet and gateway validation.
 
@@ -34,7 +46,7 @@ reliability, security validation and operational automation.
 
 
 
-\## Architecture
+\## System Architecture
 
 
 
@@ -86,23 +98,35 @@ graph TD
 
 |---|---:|
 
-| Simulated offices | 3 |
+| Global Offices | 3 |
 
 | VLANs | 12 |
 
-| Network devices | 12 |
+| Network Devices | 12 |
 
-| ISP connections | 6 |
+| ISP Connections | 6 |
 
-| VPN connections | 3 |
+| VPN Connections | 3 |
 
-| Dashboard modules | 7 |
+| Dashboard Modules | 7 |
 
-| Passing automated tests | 62 |
+| Passing Local Tests | 62 |
 
 
 
-\## Network Segmentation
+\## 1. Multi-Office Network Topology
+
+
+
+Visualize network infrastructure across three geographically distributed offices, including firewalls, switches, wireless access points, VLANs and VPN connectivity.
+
+
+
+!\[Network Topology](docs/screenshots/topology.png)
+
+
+
+\### Network Segmentation
 
 
 
@@ -120,47 +144,131 @@ graph TD
 
 
 
-\## Demonstration Scenarios
+\## 2. Network Security Validation
 
 
 
-\### ISP Failover
+Automatically identify infrastructure configuration risks.
 
 
 
-Simulate a primary ISP failure and observe automatic selection
+\- Overlapping network subnets.
 
-of the secondary ISP while maintaining simulated VPN connectivity.
+\- Duplicate VLAN identifiers.
 
+\- Invalid gateway configurations.
 
+\- Missing required network segments.
 
-\### Network Security Validation
+\- Insecure firewall policies.
 
+\- Guest network isolation violations.
 
-
-Inject overlapping subnets and insecure firewall policies to
-
-demonstrate automated configuration risk detection.
-
-
-
-\### Incident Diagnosis
+\- Missing default-deny firewall policies.
 
 
 
-Correlate ISP outages with dependent VPN failures, suppress
-
-duplicate incidents and generate remediation recommendations.
+!\[Security Validation](docs/screenshots/security.png)
 
 
 
-\### Office Expansion Planning
+\## 3. ISP Failover and VPN Resilience
 
 
 
-Estimate network equipment, wireless capacity, bandwidth,
+Simulate infrastructure failures and observe their operational impact.
 
-redundancy requirements and deployment acceptance checks.
+
+
+\- Primary ISP failure.
+
+\- Automatic secondary ISP selection.
+
+\- Complete office connectivity outage.
+
+\- ISP recovery.
+
+\- VPN tunnel failure and restoration.
+
+\- Dependent connectivity failures.
+
+
+
+!\[ISP Failover](docs/screenshots/failover.png)
+
+
+
+\## 4. Intelligent Incident Diagnosis
+
+
+
+A deterministic incident correlation engine identifies infrastructure failures and generates actionable recommendations.
+
+
+
+\- Root-cause identification.
+
+\- Incident severity classification.
+
+\- Business impact assessment.
+
+\- Dependent incident suppression.
+
+\- Recommended remediation steps.
+
+\- Human approval requirements.
+
+
+
+!\[Incident Diagnosis](docs/screenshots/diagnosis.png)
+
+
+
+\## 5. Office Expansion Planner
+
+
+
+Generate preliminary infrastructure requirements for new office deployments.
+
+
+
+The planning engine considers:
+
+
+
+\- Employee headcount.
+
+\- Number of floors.
+
+\- Meeting rooms.
+
+\- Guest capacity.
+
+\- Future workforce growth.
+
+\- Wireless access point requirements.
+
+\- Network switch requirements.
+
+\- Firewall redundancy.
+
+\- Internet bandwidth.
+
+\- Conference room AV equipment.
+
+\- Deployment acceptance checklist.
+
+
+
+!\[Office Expansion Planner](docs/screenshots/office-planner.png)
+
+
+
+\## 6. Infrastructure Event Logs
+
+
+
+Maintain visibility into simulated infrastructure events, including ISP failures, connectivity restoration and VPN status changes.
 
 
 
@@ -168,27 +276,91 @@ redundancy requirements and deployment acceptance checks.
 
 
 
-\- Python
+| Technology | Purpose |
 
-\- Streamlit
+|---|---|
 
-\- Pandas
+| Python | Infrastructure automation |
 
-\- FastAPI
+| Streamlit | Interactive operations dashboard |
 
-\- SQLAlchemy
+| Pandas | Data processing and visualization |
 
-\- Pytest
+| FastAPI | Existing application foundation |
 
-\- Git
+| SQLAlchemy | Existing database foundation |
 
-\- Mermaid
+| Pytest | Automated testing |
+
+| GitHub Actions | Continuous integration |
+
+| Mermaid | Architecture visualization |
 
 
 
-The networking dashboard uses Python modules directly.
+The networking dashboard uses Python modules directly. FastAPI and SQLAlchemy support the existing application foundation.
 
-FastAPI and SQLAlchemy support the existing application foundation.
+
+
+\## Project Structure
+
+
+
+```text
+
+intelligent-multi-office-it-control-plane/
+
+&#x20;   .github/
+
+&#x20;       workflows/
+
+&#x20;           ci.yml
+
+&#x20;   .streamlit/
+
+&#x20;       config.toml
+
+&#x20;   app/
+
+&#x20;       api/
+
+&#x20;       core/
+
+&#x20;       models/
+
+&#x20;       network/
+
+&#x20;           topology.py
+
+&#x20;           incident\_diagnosis.py
+
+&#x20;           office\_planner.py
+
+&#x20;           validators/
+
+&#x20;               vlan\_validator.py
+
+&#x20;               firewall\_validator.py
+
+&#x20;           simulators/
+
+&#x20;               resilience.py
+
+&#x20;   dashboard/
+
+&#x20;       network\_dashboard.py
+
+&#x20;   docs/
+
+&#x20;       screenshots/
+
+&#x20;   tests/
+
+&#x20;   requirements.txt
+
+&#x20;   README.md
+
+```
 
 
 
@@ -196,7 +368,33 @@ FastAPI and SQLAlchemy support the existing application foundation.
 
 
 
-Create a virtual environment and install dependencies:
+\### Prerequisites
+
+
+
+\- Python 3.13
+
+\- Git
+
+\- pip
+
+
+
+\### Clone the Repository
+
+
+
+```bash
+
+git clone https://github.com/Bharath3636/intelligent-multi-office-it-control-plane.git
+
+cd intelligent-multi-office-it-control-plane
+
+```
+
+
+
+\### Create a Virtual Environment
 
 
 
@@ -204,19 +402,47 @@ Create a virtual environment and install dependencies:
 
 python -m venv .venv
 
+```
+
+
+
+Windows CMD:
+
+
+
+```cmd
+
+.venv\\Scripts\\activate
+
+```
+
+
+
+Linux or macOS:
+
+
+
+```bash
+
+source .venv/bin/activate
+
+```
+
+
+
+\### Install Dependencies
+
+
+
+```bash
+
 python -m pip install -r requirements.txt
 
 ```
 
 
 
-Activate the virtual environment before installing dependencies
-
-when using an isolated Python environment.
-
-
-
-Launch the dashboard:
+\### Launch the Dashboard
 
 
 
@@ -225,6 +451,14 @@ Launch the dashboard:
 python -m streamlit run dashboard/network\_dashboard.py
 
 ```
+
+
+
+Open the local Streamlit application at:
+
+
+
+http://localhost:8501
 
 
 
@@ -240,57 +474,135 @@ python -m pytest -q
 
 
 
+\### Local Test Results
+
+
+
+| Test Module | Passing Tests |
+
+|---|---:|
+
+| Application Health | 4 |
+
+| Network Topology | 6 |
+
+| VLAN Validation | 8 |
+
+| Firewall Validation | 10 |
+
+| Network Resilience | 12 |
+
+| Office Expansion Planner | 12 |
+
+| Incident Diagnosis | 10 |
+
+| Total | 62 |
+
+
+
 Latest local validation: 62 passed, 0 failed.
 
 
 
-\## Screenshots
+\## Continuous Integration
 
 
 
-\### Global Operations Overview
-
-!\[Overview](docs/screenshots/overview.png)
+GitHub Actions is configured to execute automated validation and testing whenever changes are pushed or pull requests are submitted.
 
 
 
-\### Multi-Office Network Topology
-
-!\[Topology](docs/screenshots/topology.png)
+!\[CI Status](https://github.com/Bharath3636/intelligent-multi-office-it-control-plane/actions/workflows/ci.yml/badge.svg)
 
 
 
-\### Network Security Validation
-
-!\[Security](docs/screenshots/security.png)
+\## Security and Design Principles
 
 
 
-\### ISP Failover Simulation
+\- Network segmentation.
 
-!\[Failover](docs/screenshots/failover.png)
+\- Default-deny firewall policies.
+
+\- Guest network isolation.
+
+\- Infrastructure redundancy.
+
+\- Configuration validation.
+
+\- Operational visibility.
+
+\- Human-in-the-loop remediation.
+
+\- Reproducible infrastructure planning.
 
 
 
-\### Intelligent Incident Diagnosis
-
-!\[Diagnosis](docs/screenshots/diagnosis.png)
+\## Project Limitations
 
 
 
-\### Office Expansion Planner
+This project is a portfolio simulation, not a production network management system.
 
-!\[Planner](docs/screenshots/office-planner.png)
+
+
+\- All network infrastructure and telemetry are simulated.
+
+\- No production network devices are accessed.
+
+\- No real employee information is used.
+
+\- Incident diagnosis uses deterministic rules rather than an LLM.
+
+\- Firewall validation is simplified and vendor-neutral.
+
+\- Failover behavior does not model real routing convergence times.
+
+\- Equipment estimates require physical site surveys.
+
+\- Remediation recommendations require human review.
+
+\- Actual network deployments require additional validation.
+
+
+
+\## Future Enhancements
+
+
+
+\- Containerlab and FRRouting network emulation.
+
+\- Network configuration drift detection.
+
+\- Vendor-specific configuration validation.
+
+\- Infrastructure change approval workflows.
+
+\- LLM-assisted incident investigation.
+
+\- Real-time infrastructure monitoring integrations.
+
+
 
 \## Author
 
 
 
-Bharath Reddy Musirika
+\### Bharath Reddy Musirika
 
 
 
-Enterprise IT | Cloud Infrastructure | Network Automation |
+Enterprise IT | Cloud Infrastructure | Network Automation | Infrastructure Reliability
 
-Infrastructure Reliability
+
+
+Microsoft Certified Azure Administrator Associate
+
+
+
+AWS Certified Cloud Practitioner
+
+
+
+GitHub: https://github.com/Bharath3636
 
